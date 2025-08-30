@@ -17,6 +17,7 @@ IteratorパターンはAggregateとIteraterからなる構成となっている�
 
 ```mermaid
 classDiagram
+    direction LR
     class 集約されるデータクラス {
         +field1
         +field2

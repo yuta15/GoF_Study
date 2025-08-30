@@ -48,6 +48,7 @@ classDiagram
 
 ```mermaid
 classDiagram
+    direction LR
     namespace Framework{
         class Factory {
             +method1()
